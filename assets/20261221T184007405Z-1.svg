@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" width="560" height="270">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1e293b"/></marker></defs>
+  <rect x="1" y="1" width="558" height="268" rx="14" fill="#ffffff" stroke="#dbe4f0" stroke-width="1.5"/>
+  <text x="8" y="127" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic" fill="#1e293b">X(s)</text>
+  <line x1="56" y1="120" x2="72" y2="120" stroke="#1e293b" stroke-width="2" marker-end="url(#ar)"/>
+  <circle cx="100" cy="120" r="24" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+  <text x="88" y="113" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#15803d">+</text>
+  <text x="100" y="140" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#dc2626">−</text>
+  <line x1="124" y1="120" x2="174" y2="120" stroke="#1e293b" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="150" y="104" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#b45309">E(s)</text>
+  <rect x="180" y="84" width="112" height="72" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="236" y="127" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#1e293b">G(s)</text>
+  <text x="236" y="72" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="11" fill="#64748b">forward path</text>
+  <path d="M292,120 L462,120" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#ar)"/>
+  <circle cx="398" cy="120" r="6" fill="#059669"/>
+  <text x="472" y="127" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic" fill="#1e293b">Y(s)</text>
+  <path d="M398,126 L398,206 L344,206" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="230" y="180" width="110" height="52" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="285" y="212" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic" fill="#1e293b">H(s)</text>
+  <text x="318" y="176" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="11" fill="#64748b">feedback path</text>
+  <path d="M230,206 L100,206 L100,150" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="280" y="252" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="13" fill="#64748b">Feedback: part of the output returns and is compared with the input</text>
+</svg>
